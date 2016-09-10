@@ -6,7 +6,7 @@ This is a back-end related Social Currency Payment Platform(SCPP) Repository tha
 * * Base 
 * * Switch
 
-** The project is decomposed into three major components for development purpose and they are as follows:**
+**The project is decomposed into three major components for development purpose and they are as follows:**
 
 ## Mining Component
 
