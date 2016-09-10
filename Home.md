@@ -6,4 +6,4 @@ This is a back-end related Social Currency Payment Platform(SCPP) Repository tha
 * * Base 
 * * Switch
 
-![Miner, Switch, Base Node](https://1drv.ms/i/s!Ao5ij-abifEbsRgR_tD3LZTtHoqx)
+![](https://github.com/umayanga123/scpp_python_node/blob/master/a.png)
